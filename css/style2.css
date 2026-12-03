@@ -1,0 +1,222 @@
+@media (max-width: 600px) {
+  .home {
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 0 40px;
+  }
+
+  .welcome, .photo {
+    width: 100%;
+  }
+
+  .welcome {
+    flex: none;
+  }
+
+  .home h1 {
+    font-size: 30px;
+  }
+
+  .home nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 10px;
+    margin-top: 20px;
+  }
+
+  .home nav a {
+    padding: 10px 10px;
+    font-size: 20px;
+  }
+
+  .icons {
+    margin-top: 20px;
+  }
+
+  .icons img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .photo .cover {
+    max-height: none;
+  }
+
+  .page {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .title {
+    margin-bottom: 40px;
+  }
+
+  .title h1 {
+    font-size: 30px;
+    letter-spacing: 10px;
+    padding-left: 10px;
+  }
+
+  .projects {
+    gap: 40px;
+  }
+
+  .text {
+    font-size: 20px;
+  }
+
+  .email {
+    font-size: 20px;
+  }
+
+  .text section {
+    margin-top: 30px;
+  }
+
+  footer {
+    padding: 30px 20px 20px;
+    font-size: 20px;
+    letter-spacing: 0;
+  }
+
+  footer p:last-child {
+    margin-top: 20px;
+  }
+
+  header {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px 20px;
+  }
+
+  header span {
+    font-size: 20px;
+  }
+
+  header nav {
+    gap: 20px;
+    font-size: 20px;
+  }
+
+  .intro {
+    padding: 40px 0 30px;
+  }
+
+  .intro h1 {
+    font-size: 30px;
+  }
+
+  .intro > p:last-child {
+    font-size: 20px;
+  }
+
+  .subtitle {
+    font-size: 20px;
+  }
+
+  .covers {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 20px;
+  }
+
+  .cds {
+    margin-top: 30px;
+  }
+
+  dialog {
+    padding: 10px;
+  }
+
+  .bar h2 {
+    font-size: 30px;
+  }
+
+  .bar > div {
+    gap: 10px;
+  }
+
+  #help {
+    font-size: 20px;
+  }
+
+  .details {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 40px 0;
+  }
+
+  .details dl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .details dl div + div {
+    margin-top: 0;
+  }
+
+  .details > div p {
+    font-size: 20px;
+  }
+
+  .drawings {
+    gap: 30px;
+  }
+
+  .drawings figcaption {
+    font-size: 20px;
+  }
+
+  .drawings figcaption h3 {
+    font-size: 30px;
+  }
+
+  .frame {
+    padding: 10px;
+    border-width: 20px;
+    border-image-width: 20px;
+  }
+
+  .section {
+    margin-top: 40px;
+  }
+
+  .heading {
+    margin-bottom: 20px;
+  }
+
+  .heading h2 {
+    font-size: 30px;
+  }
+
+  .perfume, .workshop {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .pictures {
+    grid-template-columns: 1fr;
+  }
+
+  .chips .image {
+    height: 280px;
+  }
+
+  main > nav {
+    margin-top: 50px;
+    padding: 20px 0;
+  }
+
+  main > nav a {
+    font-size: 20px;
+  }
+}
+
+/* AI assistance: I used AI to help respect the visitor's reduced motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
